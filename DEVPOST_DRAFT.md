@@ -63,6 +63,8 @@ print—can make it easier to act on information at their own pace.
 - Include only contributors who actually worked on the project.
 - Do not select the MLH/Snowflake or Kaggle/Gemma challenge categories unless
   the project meets their separate requirements.
-- The event's form requires the solo submitter's exact school and contact
-  details. Enter those accurately before finalizing the hackathon submission.
-- Review the event's submission requirements and submit before the deadline.
+- The hackathon entry is still a draft. The submitter name and contact email
+  are entered, but the required school details and final Rules/Terms
+  attestation remain incomplete.
+- Review the event's submission requirements and terms before finalizing the
+  entry; do not attest on behalf of the submitter.

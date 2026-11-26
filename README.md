@@ -54,9 +54,12 @@ The 305 Veterans Hackathon Devpost page lists **December 1, 2026 at 10:15 AM
 GMT+5:30** as the submission deadline and says every project needs a Devpost
 submission and a live demo. The public Devpost project is
 <https://devpost.com/software/rallypoint-veterans-transition-planner>. The
-hackathon submission remains a draft until the required solo submitter contact
-details are completed. The optional MLH/Snowflake and Kaggle/Gemma prizes have
-separate requirements; this prototype does not claim to use those tools.
+hackathon submission is still a draft and has not been submitted. The
+submitter name and contact email are entered, but the required school details
+and final Rules/Terms attestation remain incomplete. Review the requirements
+and complete the attestation only after reading the terms. The optional
+MLH/Snowflake and Kaggle/Gemma prizes have separate requirements; this
+prototype does not claim to use those tools.
 
 ## Files
 
