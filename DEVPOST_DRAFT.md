@@ -51,13 +51,18 @@ print—can make it easier to act on information at their own pace.
 
 ## Live demo
 
-**Add the publicly hosted HTTPS demo URL here after deployment and testing.**
+<https://neymarkirupa.github.io/rallypoint-veterans-transition-planner/>
+
+## Source code
+
+<https://github.com/neymarkirupa/rallypoint-veterans-transition-planner>
 
 ## Notes for the submitter
 
-- Replace this note with the real live demo URL before submitting.
 - Add a short screen recording if a live presentation link is useful.
 - Include only contributors who actually worked on the project.
 - Do not select the MLH/Snowflake or Kaggle/Gemma challenge categories unless
   the project meets their separate requirements.
+- The event's form requires the solo submitter's exact school and contact
+  details. Enter those accurately before finalizing the hackathon submission.
 - Review the event's submission requirements and submit before the deadline.

@@ -15,9 +15,9 @@ keep changes after the page is closed.
 ## Deploy the live demo
 
 The `main` branch is deployed to GitHub Pages by `.github/workflows/pages.yml`.
-Enable GitHub Pages with **GitHub Actions** as the build and deployment source
-in the repository's Pages settings. The workflow publishes the site on every
-push to `main`.
+The live demo is <https://neymarkirupa.github.io/rallypoint-veterans-transition-planner/>.
+The source is <https://github.com/neymarkirupa/rallypoint-veterans-transition-planner>.
+The workflow publishes the site on every push to `main`.
 
 ## What works
 
@@ -52,10 +52,11 @@ emergency services.
 
 The 305 Veterans Hackathon Devpost page lists **December 1, 2026 at 10:15 AM
 GMT+5:30** as the submission deadline and says every project needs a Devpost
-submission and a live demo. After deployment, verify the GitHub Pages URL in a
-private browser window and add it to the Devpost project. The optional
-MLH/Snowflake and Kaggle/Gemma prizes have separate requirements; this
-prototype does not claim to use those tools.
+submission and a live demo. The public Devpost project is
+<https://devpost.com/software/rallypoint-veterans-transition-planner>. The
+hackathon submission remains a draft until the required solo submitter contact
+details are completed. The optional MLH/Snowflake and Kaggle/Gemma prizes have
+separate requirements; this prototype does not claim to use those tools.
 
 ## Files
 
